@@ -1,0 +1,16 @@
+{
+  "name": "hyper-regedit-access",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hyper Regedit access activation portal with admin-managed packages and one-device package locking.",
+  "scripts": {
+    "start": "node lib/server.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "pg": "^8.13.1"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
